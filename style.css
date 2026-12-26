@@ -1,0 +1,29 @@
+@font-face { font-family: Fredoka; src: url(fredoka.woff2) format("woff2"); font-weight: 700; font-display: swap }
+:root { --encre: #17204a; --doux: #4b5679; --creme: #fff6e3; --sable: #e9d9bb; --bleu: #1b5f9e; --mer: #2a87c8; color-scheme: light }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--creme); color: var(--encre); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100% }
+header { background: linear-gradient(#8fdcf0, var(--mer)); padding: 28px 20px 52px; text-align: center; position: relative }
+header img { width: min(230px, 62vw); height: auto; display: block; margin: 0 auto 18px }
+header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 22px; background: radial-gradient(circle at 22px 26px, var(--creme) 21px, transparent 22px) 0 0 / 44px 22px repeat-x }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px }
+nav a { color: var(--encre); background: rgba(255, 255, 255, .72); text-decoration: none; font-weight: 600; font-size: 15px; padding: 9px 16px; border-radius: 999px }
+nav a[aria-current] { background: var(--encre); color: #fff }
+main { max-width: 680px; margin: 0 auto; padding: 24px 20px 48px }
+h1, h2, h3 { font-family: Fredoka, sans-serif; line-height: 1.2; text-wrap: balance }
+h1 { font-size: clamp(30px, 8vw, 40px); margin: 0 0 8px }
+h2 { font-size: 24px; margin: 44px 0 10px }
+h3 { font-size: 19px; margin: 28px 0 6px }
+p, ul { margin: 0 0 14px }
+ul { padding-left: 22px }
+li { margin-bottom: 6px }
+a { color: var(--bleu) }
+a:focus-visible { outline: 3px solid var(--mer); outline-offset: 3px }
+.date, footer { color: var(--doux); font-size: 15px }
+.bref, .contact { background: #fff; border-radius: 18px; padding: 20px 22px; margin: 22px 0 }
+.bref ul { margin: 0 } .bref li:last-child { margin: 0 }
+.contact p:last-child { margin: 0 }
+.contact a { font-weight: 700; font-size: 19px; overflow-wrap: anywhere }
+dl { margin: 0 0 14px; display: grid; grid-template-columns: 92px 1fr; gap: 6px 14px }
+dt { color: var(--doux); font-weight: 600 } dd { margin: 0 }
+footer { max-width: 680px; margin: 0 auto; padding: 18px 20px 40px; border-top: 1px solid var(--sable) }
+@media (max-width: 460px) { dl { grid-template-columns: 1fr; gap: 0 } dd { margin-bottom: 10px } }
